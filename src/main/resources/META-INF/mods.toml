@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="quarkitemdiscordlink"
+version="${file.jarVersion}"
+displayName="Quark Item Discord Link"
+authors="Generated for a compatibility mod"
+description='''
+Relays Quark item-sharing chat messages to Simple Discord Link.
+'''
+
+[[mixins]]
+config="quarkitemdiscordlink.mixins.json"
+
+[[dependencies.quarkitemdiscordlink]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.quarkitemdiscordlink]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.quarkitemdiscordlink]]
+modId="quark"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="SERVER"
+
+[[dependencies.quarkitemdiscordlink]]
+modId="sdlink"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="SERVER"
